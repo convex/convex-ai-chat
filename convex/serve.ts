@@ -11,7 +11,7 @@ import { embedTexts } from "./ingest/embed";
 import { internal } from "./_generated/api";
 import { Id } from "./_generated/dataModel";
 
-const OPENAI_MODEL = "gpt-3.5-turbo";
+const OPENAI_MODEL = "gpt-6-luna";
 
 export const answer = internalAction({
   args: {

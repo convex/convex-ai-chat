@@ -36,8 +36,8 @@ variable on the Convex dashboard:
   (should start with `sk-`)
 
 You can change the LLM identifier `OPENAI_MODEL` in
-[`convex/serve.ts`](./convex/serve.ts) to `"gpt-4-32k"` if you're paying for
-OpenAI to improve the quality of responses.
+[`convex/serve.ts`](./convex/serve.ts) to a bigger model like `"gpt-6.2-sol"`
+to improve the quality of responses.
 
 # What is Convex?
 
